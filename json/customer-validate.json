@@ -1,0 +1,17 @@
+{
+    "customerValidationRequest": {
+        "customerName": "Aswin V",
+        "customerPan": "GCLPS1492D",
+        "customerMobile": "7738204655",
+        "dob": "1991-01-01",
+        "partnerId": "NATANGELONE001",
+        "urn": "ARGO436701",
+        "remitPurpose": "S0001",
+        "email": "abc123@gmail.com",
+        "freeField1": "",
+        "freeField2": "",
+        "freeField3": "",
+        "freeField4": "",
+        "freeField5": ""
+    }
+}
